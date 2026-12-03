@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:16-11-2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -11,31 +11,57 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+ 1. First, click on Document Settings and convert the design from Part Design to Hybrid 
+Design so you can create components.
+ <img width="337" height="387" alt="image" src="https://github.com/user-attachments/assets/79456026-c8af-4ddb-8e9d-59a9a366fe34" />
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+2. After converting to Hybrid Design, create a new sketch on the top plane.
+<img width="112" height="116" alt="Screenshot 2026-11-30 155508" src="https://github.com/user-attachments/assets/1e92c862-ec83-4ca7-b198-db196732fa8a" />
 
-### STEP-2:
-Select sketch option and choose create sketch
+3. Next click on a new sketch and draw a 30 mm × 30 mm square and finish the sketch. 
+4. Extrude the square to 4 mm, change the operation to New Component, and complete 
+the extrude.  
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+ <img width="413" height="332" alt="image" src="https://github.com/user-attachments/assets/391a0e64-b87f-4472-bc6e-21a95f8bdc03" />
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+5. Then, select the bottom face of the block, create a new sketch, draw a 2 mm × 2 mm 
+square at each corner of the larger square, and finish the sketch so you have reference 
+points to join the leg components.
+   
+   <img width="417" height="390" alt="image" src="https://github.com/user-attachments/assets/b9a31181-128e-4722-961a-655a4b77c4ce" />
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+ 6. After that, hide the base component, create a new sketch with a 2 mm × 2 mm square, 
+finish the sketch, and extrude it by about 30 mm with the operation set to New 
+Component. 
+
+    <img width="117" height="283" alt="image" src="https://github.com/user-attachments/assets/5e715a10-5ed9-4565-8903-493c48355767" />
+
+7. Next, right-click the leg component, then copy and paste it to create the remaining three 
+legs for the table. 
+
+  <img width="245" height="521" alt="image" src="https://github.com/user-attachments/assets/ab36bb90-6d08-48c7-929f-079448a165c6" />
+
+
+8. Finally, click Assemble → Joint to join the leg components (the rods) to the base 
+component. 
+
+     <img width="486" height="530" alt="image" src="https://github.com/user-attachments/assets/4c564d7f-6a5f-48ad-a1ea-20e6fda543ea" />
+
+
+
+
+
+## SKETCHES:
+
+  <img width="520" height="640" alt="image" src="https://github.com/user-attachments/assets/ab756c36-8fa1-48dc-863f-cc4d1a2a9089" />
+
 
 ## OUTPUT
+
+   <img width="922" height="670" alt="Screenshot 2026-12-03 153620" src="https://github.com/user-attachments/assets/615ff1d1-93e4-4418-b821-cb7a58c21ff3" />
+
+   <img width="1153" height="345" alt="Screenshot 2026-12-03 153703" src="https://github.com/user-attachments/assets/27e1501f-28b2-4cf5-9e13-3139246e0f23" />
 
 
 ## RESULT:
